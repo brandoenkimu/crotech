@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025569689224",
+    "project_id": "crop-tech-solution",
+    "storage_bucket": "crop-tech-solution.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025569689224:android:3aa2d70be2f9e7a05a193d",
+        "android_client_info": {
+          "package_name": "com.croptech.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL3UxVdlfAFCN4VF1nYb0NGJe5reRhuPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
